@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DrumKit - MPC Style</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="drumkit">
+    <div class="waveform"></div>
+
+    <div class="instrument-pads">
+      <section class="instrument-row">
+        <p class="section-label">Kick + Snare</p>
+        <div class="pad-row">
+          <button class="pad" data-sound="kick" aria-label="Kick"></button>
+          <button class="pad" data-sound="snare" aria-label="Snare"></button>
+        </div>
+      </section>
+
+      <section class="instrument-row">
+        <p class="section-label">Toms</p>
+        <div class="pad-row">
+          <button class="pad" data-sound="tom-high" aria-label="High Tom"></button>
+          <button class="pad" data-sound="tom-mid" aria-label="Mid Tom"></button>
+        </div>
+      </section>
+
+      <section class="instrument-row">
+        <p class="section-label">Hats</p>
+        <div class="pad-row">
+          <button class="pad" data-sound="hihat-open" aria-label="Open Hi-Hat"></button>
+          <button class="pad" data-sound="hihat-closed" aria-label="Closed Hi-Hat"></button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
